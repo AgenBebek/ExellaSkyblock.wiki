@@ -1,5 +1,3 @@
-# Custom Enchantments
-
 Welcome to the enchantments wiki! Below is a complete list of all available custom enchantments, their max levels, what items they can be applied to, and their exact effects.
 
 | Enchantment | Tier | Applies To | Max Level | Description |
