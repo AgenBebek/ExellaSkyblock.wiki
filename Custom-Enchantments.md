@@ -76,8 +76,6 @@ Welcome to the enchantments wiki! Below is a complete list of all available cust
 | **Tender Touch** | Rare | Hoes, Axes | 1 | Prevents breaking crops that are not fully grown. |
 | **Regrowth** | Legendary | Hoes, Axes | 1 | Replants vanilla crops when you harvest them. |
 | **Fireproof** | Rare | Leggings | 3 | Has a 30/60/100% chance to extinguish fire when you are burning. |
-| **Gemify** | Mythical | Pickaxe | 5 | Has a chance to turn ore block into its block with 5% chance per level. Cooldown 4 seconds. Cannot work with silk touch. |
-| **Multiplication** | Mythical | Pickaxe | 5 | Has a 15/20/25/30/35% chance to multiply ore drops. Cooldown 6 Seconds. |
 | **Stonecutter** | Common | Pickaxes | 3 | Grants 1/2/3 cobblestone per ore mined. Cannot work with silk touch. |
 | **Experience** | Rare | Pickaxes | 5 | Has a chance to drop exp when mining ore by 1-5 with a 15% chance per level. Cooldown 1 seconds. Cannot work with silk touch. |
 | **Smelting Touch** | Rare | Pickaxes | 3 | Has a 35/70/100% chance to auto smelt. |
@@ -85,6 +83,8 @@ Welcome to the enchantments wiki! Below is a complete list of all available cust
 | **Expcavator** | Legendary | Pickaxes | 5 | Has a chance to drop exp instead when mining cobblestone by 1-3 with a 10% chance per level. Cooldown 1 seconds. Cannot work with smelter pickaxe or touch. |
 | **Replenish** | Legendary | Pickaxes | 3 | Has a 30% chance per level to increase hunger when break blocks. |
 | **Voidpick** | Legendary | Pickaxes | 6 | Instantly breaks obsidian with cooldown. Cooldown 6/5/4/3/2/1. |
+| **Gemify** | Mythical | Pickaxes | 5 | Has a chance to turn ore block into its block with 5% chance per level. Cooldown 4 seconds. Cannot work with silk touch. |
+| **Multiplication** | Mythical | Pickaxes | 5 | Has a 15/20/25/30/35% chance to multiply ore drops. Cooldown 6 Seconds. |
 | **Divine Ward** | Mythical | Shield, Rings | 4 | Has a 25/50/75/100% chance to be immune to potion of harming. No cooldown. |
 | **Immovable** | Legendary | Swords | 3 | Has a 30/60/100% chance to stop knockback when attacked by mobs. |
 | **Adrenaline** | Common | Swords, Axes, Trident | 3 | Has a 25/50/75% chance to gain haste 1/2/3 for 3/4/5 seconds when using melee. Cooldown 3/2/1 seconds. |
